@@ -1,0 +1,15 @@
+system: "ansi8"
+name: "Ayu Dark"
+author: "Khue Nguyen <Z5483Y@gmail.com>"
+variant: "dark"
+bright_adj_hsl:
+  lightness: 0.25
+palette:
+  ansi0:   "#0f1419"
+  ansi1:   "#f07178"
+  ansi2:   "#b8cc52"
+  ansi3:   "#ffb454"
+  ansi4:   "#59c2ff"
+  ansi5:   "#d2a6ff"
+  ansi6:   "#95e6cb"
+  ansi7:   "#e6e1cf"
